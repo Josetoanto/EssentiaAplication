@@ -39,7 +39,7 @@ class ParfumRepositoryImpl(
 
     override suspend fun deleteParfum(token: String, id: Int): Result<Unit> {
         return try {
-            remoteDataSource.deleteParfum(token, id)
+            remoteDataSource.deleteParfum(token, id)  // Ignoramos el body
             Result.success(Unit)
         } catch (e: Exception) {
             Result.failure(e)

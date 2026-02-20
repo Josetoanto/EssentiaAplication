@@ -3,6 +3,7 @@ package com.josetoanto.myapplication.features.Parfums.data.datasource
 import com.josetoanto.myapplication.core.network.ParfumsApi
 import com.josetoanto.myapplication.features.Parfums.data.model.ParfumRequest
 import com.josetoanto.myapplication.features.Parfums.data.model.ParfumResponse
+import okhttp3.ResponseBody
 
 class ParfumsRemoteDataSource(private val parfumsApi: ParfumsApi) {
 
@@ -18,7 +19,7 @@ class ParfumsRemoteDataSource(private val parfumsApi: ParfumsApi) {
         return parfumsApi.updateParfum("Bearer $token", id, parfumRequest)
     }
 
-    suspend fun deleteParfum(token: String, id: Int): String {
+    suspend fun deleteParfum(token: String, id: Int): ResponseBody {
         return parfumsApi.deleteParfum("Bearer $token", id)
     }
 }
