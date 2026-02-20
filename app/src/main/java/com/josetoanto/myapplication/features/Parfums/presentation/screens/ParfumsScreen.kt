@@ -55,7 +55,7 @@ fun ParfumsScreen(
             TopAppBar(
                 title = {
                     Text(
-                        text = "✦ Essentia Perfumes",
+                        text = "✦ Essentia Perfumes ",
                         style = MaterialTheme.typography.titleLarge
                     )
                 },
